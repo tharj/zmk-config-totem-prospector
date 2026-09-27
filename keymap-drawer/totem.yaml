@@ -120,39 +120,39 @@ layers:
   Mouse:
   - ''
   - ''
-  - ''
-  - ''
+  - RCtrl
+  - LShift
   - ''
   - ''
   - ''
   - Mouse ↑
   - ''
   - ''
-  - ''
-  - ''
-  - RCtrl
-  - LShift
-  - ''
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
   - ''
   - Mouse ←
   - Mouse ↓
   - Mouse →
   - ''
   - {t: ▽, type: trans}
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
   - ''
   - ''
   - ''
   - ''
   - ''
   - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - Middle Click
+  - Left Click
   - Right Click
-  - ''
   - Left Click
   - Middle Click
   - Right Click
